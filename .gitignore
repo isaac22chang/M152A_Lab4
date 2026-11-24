@@ -1,0 +1,42 @@
+# Vivado local state and generated project outputs
+.Xil/
+*.cache/
+*.runs/
+*.sim/
+*.hw/
+*.gen/
+*.ip_user_files/
+
+# Vivado logs, journals, and usage reports
+*.jou
+*.log
+*.str
+*.pb
+webtalk*.xml
+webtalk*.html
+usage_statistics_webtalk.xml
+
+# Generated synthesis, implementation, and programming artifacts
+*.dcp
+*.bit
+*.bin
+*.ltx
+
+# Simulation products (keep hand-authored *.wcfg waveform layouts)
+xsim.dir/
+*.wdb
+*.vcd
+*.vpd
+*.fst
+
+# Generated SDK / hardware export directories
+*.sdk/
+*.hdf
+
+# OS / editor clutter
+.DS_Store
+Thumbs.db
+*~
+*.swp
+*.swo
+.vscode/.history/
