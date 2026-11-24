@@ -29,6 +29,8 @@ module top(
         output [3:0] an,
         output dp
     );
+    wire sync_reset;
+    
     
     // Connections to/from neural network
     wire [7:0] rx_byte; // from uart_top to neural network
@@ -39,11 +41,15 @@ module top(
     wire tx_busy; // from uart_top to neural network
     
     
-    
+    debouncer u_debouncer (
+        .clk(clk),
+        .async_reset(reset),
+        .sync_reset(sync_reset)
+    );
     
     uart_top u_uart_top (
         .clk(clk),
-        .reset(reset),
+        .reset(sync_reset),
         .i_rx(i_rx),
         .o_rx_byte(rx_byte),
         .o_rx_valid(rx_valid),
